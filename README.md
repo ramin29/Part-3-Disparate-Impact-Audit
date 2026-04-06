@@ -69,12 +69,7 @@ Fairness Metrics:
 
 ## Instructions for Reproducing the Results
 
-Step 1: Clone the Repository
-
-    git clone https://github.com/username/compas-fairness-audit.git
-    cd compas-fairness-audit
-
-Step 2: Install Dependencies
+Step 1: Install Dependencies
 
     pip install pandas numpy matplotlib seaborn statsmodels scipy scikit-learn shap lime dice-ml solas-ai
 
@@ -82,13 +77,13 @@ Or check if libraries are already installed:
 
     pip list
 
-Step 3: Dataset
+Step 2: Dataset
 
 The analysis uses the COMPAS recidivism dataset from ProPublica. Data loads automatically from URL:
 
     url = "https://raw.githubusercontent.com/propublica/compas-analysis/master/compas-scores-two-years.csv"
 
-Step 4: Run the Analysis
+Step 3: Run the Analysis
 
 Option A - Google Colab:
 1. Upload notebooks to Google Colab
